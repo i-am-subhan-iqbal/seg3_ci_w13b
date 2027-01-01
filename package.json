@@ -1,0 +1,26 @@
+{
+  "name": "seg3_ci_w13b",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/i-am-subhan-iqbal/seg3_ci_w13b.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/i-am-subhan-iqbal/seg3_ci_w13b/issues"
+  },
+  "homepage": "https://github.com/i-am-subhan-iqbal/seg3_ci_w13b#readme",
+  "devDependencies": {
+    "htmlhint": "^1.9.2",
+    "parcel": "^2.16.4",
+    "stylelint": "^18.3.0"
+  }
+}
